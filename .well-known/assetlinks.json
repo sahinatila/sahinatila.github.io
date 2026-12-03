@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.asistanuygulamalar.mutfak",
+    "sha256_cert_fingerprints": [
+      "FB:D5:36:D1:81:41:88:AF:9F:51:32:3C:66:71:E0:ED:6C:A5:B2:64:4C:54:D0:30:BE:0B:A0:95:BF:3F:F9:C3",
+      "12:04:25:2E:F6:29:9F:B6:FB:A2:15:20:97:6E:74:8E:26:4E:65:D4:0A:BE:BA:6D:FF:A4:CE:53:4F:E0:5B:67"
+    ]
+  }
+}]
